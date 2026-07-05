@@ -1,0 +1,130 @@
+/* IT 3203 Project
+   Author: Aubrey Morning
+   Topic: Understanding HTTP
+*/
+
+/* Main page style */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f4f7fa;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Page header */
+header {
+    background-color: #1f4e79;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1,
+header p {
+    color: white;
+}
+
+/* Navigation menu using Flexbox */
+nav {
+    background-color: #2d6ca2;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+/* Main content area */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* ID selector */
+#welcome {
+    border-left: 5px solid #2d6ca2;
+}
+
+/* Class selectors */
+.info-box {
+    background-color: #eef5fb;
+    border: 1px solid #bdd7ee;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.home-image {
+    display: block;
+    width: 80%;
+    max-width: 500px;
+    margin: 25px auto;
+    border: 2px solid #cccccc;
+    border-radius: 10px;
+}
+
+.caption {
+    text-align: center;
+    font-style: italic;
+    color: #666666;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+h2,
+h3 {
+    color: #1f4e79;
+}
+
+/* Table style */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #1f4e79;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Footer */
+footer {
+    background-color: #1f4e79;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #ffd166;
+}
