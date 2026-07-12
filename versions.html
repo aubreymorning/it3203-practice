@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,6 +22,7 @@
     <a href="history.html">History</a>
     <a href="versions.html">Versions</a>
     <a href="concepts.html">Key Concepts</a>
+    <a href="quiz.html">Quiz</a>
     <a href="references.html">References</a>
     <a href="about.html">About</a>
 </nav>
@@ -30,13 +32,25 @@
     <!-- HTTP Versions Section -->
     <section id="versions-section">
 
-        <h2>Major HTTP Versions</h2>
+        <h2>How HTTP Has Improved</h2>
 
         <p>
-            HTTP has continued to improve over the years to support faster,
-            more secure, and more efficient communication between web browsers
-            and web servers. The table below summarizes the major versions of HTTP.
+            Since the creation of the World Wide Web, HTTP has continued to
+            evolve to meet the needs of modern websites. Each new version of
+            HTTP introduced improvements that made communication between web
+            browsers and web servers faster, more efficient, and more secure.
+            These updates help reduce page loading times while improving the
+            overall user experience.
         </p>
+
+        <p>
+            Earlier versions focused on basic communication, while newer
+            versions support streaming media, cloud applications, online
+            shopping, and interactive websites that millions of people use
+            every day.
+        </p>
+
+        <h2>Major HTTP Versions</h2>
 
         <table>
 
@@ -46,31 +60,88 @@
             </tr>
 
             <tr>
-                <td>HTTP 0.9</td>
-                <td>Supported simple text documents.</td>
+                <td>HTTP/0.9</td>
+                <td>Supported simple text documents using only the GET method.</td>
             </tr>
 
             <tr>
-                <td>HTTP 1.0</td>
-                <td>Added headers and support for different file types.</td>
+                <td>HTTP/1.0</td>
+                <td>Added request headers, response headers, status codes, and support for multiple file types.</td>
             </tr>
 
             <tr>
-                <td>HTTP 1.1</td>
-                <td>Improved performance with persistent connections.</td>
+                <td>HTTP/1.1</td>
+                <td>Introduced persistent connections, improved caching, and became the standard version for many years.</td>
             </tr>
 
             <tr>
-                <td>HTTP 2</td>
-                <td>Introduced multiplexing for faster page loading.</td>
+                <td>HTTP/2</td>
+                <td>Added multiplexing, header compression, and improved performance for modern websites.</td>
             </tr>
 
             <tr>
-                <td>HTTP 3</td>
-                <td>Uses QUIC to improve speed, security, and reliability.</td>
+                <td>HTTP/3</td>
+                <td>Uses the QUIC protocol to improve speed, security, and reliability while reducing connection delays.</td>
             </tr>
 
         </table>
+
+        <h2>Comparison of the Versions</h2>
+
+        <p>
+            HTTP/0.9 was designed for a much simpler internet and only supported
+            downloading text documents. As websites became more advanced,
+            HTTP/1.0 introduced important features that allowed browsers and
+            servers to exchange more information during each request.
+        </p>
+
+        <p>
+            HTTP/1.1 became the most widely used version because it improved
+            efficiency by allowing multiple requests to use the same connection.
+            This reduced delays and improved loading speeds for websites with
+            many images, files, and scripts.
+        </p>
+
+        <p>
+            HTTP/2 focused on improving performance. Instead of opening several
+            connections between the browser and server, it allowed multiple
+            requests to travel across a single connection at the same time.
+            This feature, known as multiplexing, significantly reduced loading
+            times for complex webpages.
+        </p>
+
+        <p>
+            HTTP/3 is the newest version and replaces the traditional TCP
+            transport protocol with QUIC. QUIC helps websites recover more
+            quickly from network interruptions while improving both speed and
+            security. Many popular websites and cloud services now support
+            HTTP/3.
+        </p>
+
+        <div class="info-box">
+            <h3>Key Improvements Over Time</h3>
+
+            <ul>
+                <li>Faster webpage loading</li>
+                <li>Better support for multimedia content</li>
+                <li>Persistent network connections</li>
+                <li>Improved caching</li>
+                <li>Header compression</li>
+                <li>Multiplexing of requests</li>
+                <li>Stronger security through HTTPS and QUIC</li>
+            </ul>
+        </div>
+
+        <h2>Why These Improvements Matter</h2>
+
+        <p>
+            Every new version of HTTP has been designed to solve problems found
+            in earlier versions. These improvements make websites load faster,
+            reduce network traffic, improve security, and provide a smoother
+            experience for users. Understanding these versions helps explain
+            why today's web applications are much faster and more reliable than
+            the first websites created over thirty years ago.
+        </p>
 
     </section>
 
@@ -83,7 +154,9 @@
 
     <p>
         This is a class project for
-        <a href="https://ksuweb.github.io/IT3203/" target="_blank">IT 3203</a>.
+        <a href="https://ksuweb.github.io/IT3203/" target="_blank">
+            IT 3203
+        </a>.
     </p>
 
 </footer>

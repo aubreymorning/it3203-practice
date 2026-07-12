@@ -1,10 +1,18 @@
+
 /* IT 3203 Project
    Author: Aubrey Morning
    Topic: Understanding HTTP
 */
 
-/* Main page style */
+/* Page setup */
+html {
+    min-height: 100%;
+}
+
 body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
     background-color: #f4f7fa;
@@ -30,6 +38,7 @@ nav {
     background-color: #2d6ca2;
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 20px;
     padding: 15px;
 }
@@ -46,15 +55,19 @@ nav a:hover {
 
 /* Main content area */
 main {
+    flex: 1;
+    width: 90%;
     max-width: 900px;
     margin: 30px auto;
     padding: 20px;
+    box-sizing: border-box;
 }
 
 section {
     background-color: white;
     border: 1px solid #cccccc;
     padding: 20px;
+    margin-bottom: 20px;
     border-radius: 8px;
 }
 
@@ -76,6 +89,7 @@ section {
     display: block;
     width: 80%;
     max-width: 500px;
+    height: auto;
     margin: 25px auto;
     border: 2px solid #cccccc;
     border-radius: 10px;
@@ -94,6 +108,20 @@ h3 {
     color: #1f4e79;
 }
 
+/* Homepage page links */
+.page-list li {
+    margin-bottom: 12px;
+}
+
+.page-list a {
+    color: #1f4e79;
+    font-weight: bold;
+}
+
+.page-list a:hover {
+    color: #b35c00;
+}
+
 /* Table style */
 table {
     width: 100%;
@@ -105,6 +133,7 @@ th {
     background-color: #1f4e79;
     color: white;
     padding: 12px;
+    text-align: left;
 }
 
 td {
@@ -116,15 +145,174 @@ tr:nth-child(even) {
     background-color: #f2f2f2;
 }
 
+/* Quiz page */
+.quiz-container {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.question {
+    background-color: #f8fafc;
+    border: 1px solid #d5dce3;
+    border-left: 5px solid #2d6ca2;
+    padding: 18px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+.question h3 {
+    margin-top: 0;
+}
+
+/* Quiz text input */
+input[type="text"] {
+    width: 100%;
+    max-width: 450px;
+    padding: 10px;
+    border: 1px solid #999999;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus {
+    border-color: #2d6ca2;
+    outline: 2px solid #bdd7ee;
+}
+
+/* Quiz answer choices */
+.answer-option {
+    display: block;
+    margin: 10px 0;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.answer-option:hover {
+    background-color: #eef5fb;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+/* Quiz buttons */
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+button {
+    background-color: #1f4e79;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2d6ca2;
+}
+
+.reset-button {
+    background-color: #666666;
+}
+
+.reset-button:hover {
+    background-color: #444444;
+}
+
+/* Quiz results */
+#quiz-results {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    border: 2px solid #2d6ca2;
+    border-radius: 8px;
+    background-color: #eef5fb;
+}
+
+.correct {
+    color: #1b6e2e;
+    background-color: #e8f5e9;
+    border-left: 5px solid #1b6e2e;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.incorrect {
+    color: #a61b1b;
+    background-color: #fdeaea;
+    border-left: 5px solid #a61b1b;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.pass {
+    color: #1b6e2e;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.fail {
+    color: #a61b1b;
+    font-size: 24px;
+    font-weight: bold;
+}
+
 /* Footer */
 footer {
     background-color: #1f4e79;
     color: white;
     text-align: center;
     padding: 15px;
-    margin-top: 40px;
+    margin-top: auto;
+}
+
+footer p {
+    margin: 5px 0;
 }
 
 footer a {
     color: #ffd166;
 }
+
+footer a:hover {
+    color: white;
+}
+
+/* Mobile layout */
+@media screen and (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    main {
+        width: 95%;
+        margin: 15px auto;
+        padding: 10px;
+    }
+
+    .home-image {
+        width: 100%;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+

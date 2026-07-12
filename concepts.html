@@ -21,6 +21,7 @@
     <a href="history.html">History</a>
     <a href="versions.html">Versions</a>
     <a href="concepts.html">Key Concepts</a>
+    <a href="quiz.html">Quiz</a>
     <a href="references.html">References</a>
     <a href="about.html">About</a>
 </nav>
@@ -33,53 +34,154 @@
         <h2>Important HTTP Concepts</h2>
 
         <p>
-            Understanding these basic HTTP concepts makes it easier to learn how
-            websites communicate across the Internet.
+            Understanding HTTP requires learning several important terms used
+            during communication between a web browser and a web server.
+            Together, these concepts explain how a user can request a webpage,
+            receive information, submit a form, or interact with an online
+            application.
         </p>
 
         <ol>
 
             <li>
-                <strong>Client</strong><br>
-                The client is usually a web browser that sends a request to a web server for information.
+                <strong>Client</strong>
+
+                <p>
+                    A client is a device or program that requests information
+                    from another computer. In web communication, the client is
+                    usually a browser such as Google Chrome, Microsoft Edge,
+                    Firefox, or Safari. When a user enters a web address or
+                    clicks a link, the browser sends an HTTP request to a web
+                    server.
+                </p>
             </li>
 
-            <br>
-
             <li>
-                <strong>Server</strong><br>
-                The server stores websites and sends the requested information back to the browser.
+                <strong>Server</strong>
+
+                <p>
+                    A server is a computer or software system that stores
+                    websites, files, applications, and other resources. It
+                    listens for requests from clients and sends back the
+                    requested information. One server may respond to many
+                    different users at the same time.
+                </p>
             </li>
 
-            <br>
-
             <li>
-                <strong>Request</strong><br>
-                A request is a message sent from the browser asking the server for a webpage or another resource.
+                <strong>HTTP Request</strong>
+
+                <p>
+                    An HTTP request is a message sent from a client to a server.
+                    The request tells the server what resource the client wants
+                    and what action should be performed. For example, a browser
+                    may send a GET request to retrieve a webpage or a POST
+                    request to submit information from a form.
+                </p>
             </li>
 
-            <br>
-
             <li>
-                <strong>Response</strong><br>
-                The response is the information the server sends back after receiving a request.
+                <strong>HTTP Response</strong>
+
+                <p>
+                    An HTTP response is the message a server sends back after
+                    receiving a request. The response can include webpage
+                    content, an image, a document, data from an application, or
+                    an error message. It also includes a status code that
+                    explains whether the request was successful.
+                </p>
             </li>
 
-            <br>
-
             <li>
-                <strong>URL</strong><br>
-                A URL is the web address that tells the browser where to find a webpage.
+                <strong>URL</strong>
+
+                <p>
+                    URL stands for Uniform Resource Locator. It is the address
+                    used to locate a resource on the web. A URL may include the
+                    protocol, domain name, path, and other information. For
+                    example, the beginning of a URL may use HTTP or HTTPS to
+                    identify how communication should occur.
+                </p>
             </li>
 
-            <br>
+            <li>
+                <strong>HTTP Methods</strong>
+
+                <p>
+                    HTTP methods describe the action a client wants the server
+                    to perform. GET is commonly used to retrieve information.
+                    POST is often used to submit new information. PUT can be
+                    used to update information, while DELETE is used to remove
+                    a resource. These methods are commonly used by websites and
+                    web APIs.
+                </p>
+            </li>
 
             <li>
-                <strong>HTTPS</strong><br>
-                HTTPS is the secure version of HTTP that encrypts data while it travels across the Internet.
+                <strong>HTTPS</strong>
+
+                <p>
+                    HTTPS stands for Hypertext Transfer Protocol Secure. It is
+                    the secure version of HTTP. HTTPS encrypts information while
+                    it travels between the client and server, helping prevent
+                    unauthorized users from reading sensitive data such as
+                    passwords, payment information, and personal details.
+                </p>
             </li>
 
         </ol>
+
+        <div class="info-box">
+            <h3>Example of HTTP Communication</h3>
+
+            <ol>
+                <li>A user enters a website address into a browser.</li>
+                <li>The browser sends an HTTP request to the web server.</li>
+                <li>The server receives and processes the request.</li>
+                <li>The server creates an HTTP response.</li>
+                <li>The browser displays the returned webpage to the user.</li>
+            </ol>
+        </div>
+
+        <h2>HTTP Status Codes</h2>
+
+        <p>
+            Status codes are numbers included in an HTTP response. They help
+            the browser understand what happened after a request was sent.
+            Some common status codes include:
+        </p>
+
+        <ul>
+            <li>
+                <strong>200 OK:</strong> The request was successful.
+            </li>
+
+            <li>
+                <strong>301 Moved Permanently:</strong> The requested resource
+                has been moved to another address.
+            </li>
+
+            <li>
+                <strong>404 Not Found:</strong> The requested webpage or
+                resource could not be found.
+            </li>
+
+            <li>
+                <strong>500 Internal Server Error:</strong> The server
+                experienced a problem while processing the request.
+            </li>
+        </ul>
+
+        <h2>Why These Concepts Matter</h2>
+
+        <p>
+            These concepts are important because they explain the basic process
+            behind nearly every website. Web developers use requests, responses,
+            methods, URLs, and status codes to create websites and applications
+            that communicate correctly. Understanding these terms also makes it
+            easier to troubleshoot website errors and learn more advanced topics
+            such as APIs, web security, and server-side development.
+        </p>
 
     </section>
 
@@ -92,7 +194,9 @@
 
     <p>
         This is a class project for
-        <a href="https://ksuweb.github.io/IT3203/" target="_blank">IT 3203</a>.
+        <a href="https://ksuweb.github.io/IT3203/" target="_blank">
+            IT 3203
+        </a>.
     </p>
 
 </footer>

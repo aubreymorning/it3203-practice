@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTTP Self-Assessment Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Page Header -->
+<header>
+    <h1>HTTP Self-Assessment Quiz</h1>
+    <p>Test your understanding of HTTP and web communication</p>
+</header>
+
+<!-- Main Navigation Menu -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="history.html">History</a>
+    <a href="versions.html">Versions</a>
+    <a href="concepts.html">Key Concepts</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="references.html">References</a>
+    <a href="about.html">About</a>
+</nav>
+
+<main>
+    <section class="quiz-container">
+        <h2>Test Your Knowledge</h2>
+
+        <p>
+            Answer all five questions. After submitting the quiz, you will
+            receive your total score and feedback for each question.
+        </p>
+
+    <form id="quiz-form">
+
+    <!-- Question 1: Fill in the blank -->
+    <div class="question">
+        <h3>Question 1</h3>
+
+        <label for="question1">
+            What does HTTP stand for?
+        </label>
+
+        <br><br>
+
+        <input
+            type="text"
+            id="question1"
+            name="question1"
+            placeholder="Enter your answer">
+    </div>
+
+    <!-- Question 2: Multiple choice -->
+    <div class="question">
+        <h3>Question 2</h3>
+
+        <p>Which port is commonly used for standard HTTP traffic?</p>
+
+        <label class="answer-option">
+            <input type="radio" name="question2" value="21">
+            Port 21
+        </label>
+
+        <label class="answer-option">
+            <input type="radio" name="question2" value="80">
+            Port 80
+        </label>
+
+        <label class="answer-option">
+            <input type="radio" name="question2" value="443">
+            Port 443
+        </label>
+
+        <label class="answer-option">
+            <input type="radio" name="question2" value="25">
+            Port 25
+        </label>
+    </div>
+
+    <!-- Question 3: Multiple choice -->
+    <div class="question">
+        <h3>Question 3</h3>
+
+        <p>Which protocol encrypts web communication?</p>
+
+        <label class="answer-option">
+            <input type="radio" name="question3" value="FTP">
+            FTP
+        </label>
+
+        <label class="answer-option">
+            <input type="radio" name="question3" value="HTTP">
+            HTTP
+        </label>
+
+        <label class="answer-option">
+            <input type="radio" name="question3" value="HTTPS">
+            HTTPS
+        </label>
+
+        <label class="answer-option">
+            <input type="radio" name="question3" value="SMTP">
+            SMTP
+        </label>
+    </div>
+
+    <!-- Question 4: Multiple choice -->
+    <div class="question">
+        <h3>Question 4</h3>
+
+        <p>Which HTTP method is normally used to retrieve data?</p>
+
+        <label class="answer-option">
+            <input type="radio" name="question4" value="POST">
+            POST
+        </label>
+
+        <label class="answer-option">
+            <input type="radio" name="question4" value="DELETE">
+            DELETE
+        </label>
+
+        <label class="answer-option">
+            <input type="radio" name="question4" value="GET">
+            GET
+        </label>
+
+        <label class="answer-option">
+            <input type="radio" name="question4" value="PUT">
+            PUT
+        </label>
+    </div>
+
+    <!-- Question 5: Multiple selection -->
+    <div class="question">
+        <h3>Question 5</h3>
+
+        <p>
+            Which of the following are valid HTTP methods?
+            Select all correct answers.
+        </p>
+
+        <label class="answer-option">
+            <input type="checkbox" name="question5" value="GET">
+            GET
+        </label>
+
+        <label class="answer-option">
+            <input type="checkbox" name="question5" value="POST">
+            POST
+        </label>
+
+        <label class="answer-option">
+            <input type="checkbox" name="question5" value="PUT">
+            PUT
+        </label>
+
+        <label class="answer-option">
+            <input type="checkbox" name="question5" value="DELETE">
+            DELETE
+        </label>
+
+        <label class="answer-option">
+            <input type="checkbox" name="question5" value="LOGIN">
+            LOGIN
+        </label>
+    </div>
+
+    <!-- Quiz buttons -->
+    <div class="button-group">
+        <button type="button" id="submit-quiz">
+            Submit Quiz
+        </button>
+
+        <button type="reset" id="reset-quiz" class="reset-button">
+            Retake Quiz
+        </button>
+    </div>
+
+</form>
+
+<!-- JavaScript will display results here -->
+<div id="quiz-results"></div>
+
+
+    </section>
+</main>
+
+<!-- Website Footer -->
+<footer>
+    <p>IT 3203 Web Development Project</p>
+
+    <p>
+        This is a class project for
+        <a href="https://ksuweb.github.io/IT3203/" target="_blank">
+            IT 3203
+        </a>.
+    </p>
+</footer>
+<!-- Connect the quiz page to the JavaScript grading file -->
+<script src="quiz.js"></script>
+
+</body>
+</html>
