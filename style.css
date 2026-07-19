@@ -289,30 +289,170 @@ footer a:hover {
     color: white;
 }
 
-/* Mobile layout */
+/* Responsive design for tablets */
+@media screen and (max-width: 900px) {
+
+    /* Header */
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    /* Navigation */
+    nav {
+        gap: 12px;
+        padding: 12px;
+    }
+
+    /* Main content */
+    main {
+        width: 94%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    /* Images */
+    .home-image {
+        width: 90%;
+    }
+
+    /* Tables */
+    table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    /* Quiz */
+    .quiz-container {
+        padding: 20px;
+    }
+}
+
+
+/* Responsive design for mobile phones */
 @media screen and (max-width: 600px) {
+
+    /* Header */
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 1.7rem;
+        line-height: 1.2;
+    }
+
+    header p {
+        font-size: 0.95rem;
+    }
+
+    /* Navigation */
     nav {
         flex-direction: column;
         align-items: center;
         gap: 8px;
-    }
-
-    main {
-        width: 95%;
-        margin: 15px auto;
         padding: 10px;
     }
 
-    .home-image {
+    nav a {
+        display: block;
         width: 100%;
+        text-align: center;
+        padding: 8px 0;
     }
 
+    /* Main content */
+    main {
+        width: 100%;
+        margin: 10px auto;
+        padding: 10px;
+    }
+
+    section {
+        padding: 15px;
+        margin-bottom: 15px;
+        border-radius: 5px;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    h3 {
+        font-size: 1.15rem;
+    }
+
+    /* Images */
+    .home-image {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 15px auto;
+    }
+
+    /* Tables */
+    table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        white-space: nowrap;
+        font-size: 0.9rem;
+    }
+
+    th,
+    td {
+        padding: 9px;
+    }
+
+    /* Quiz */
+    .quiz-container {
+        padding: 12px;
+    }
+
+    .question {
+        padding: 12px;
+        border-left-width: 4px;
+    }
+
+    input[type="text"] {
+        width: 100%;
+        max-width: 100%;
+        font-size: 16px;
+    }
+
+    .answer-option {
+        padding: 7px 4px;
+    }
+
+    /* Buttons */
     .button-group {
         flex-direction: column;
+        gap: 10px;
     }
 
     button {
         width: 100%;
+        padding: 12px;
+    }
+
+    /* Quiz results */
+    #quiz-results {
+        padding: 15px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 12px 8px;
+        font-size: 0.9rem;
     }
 }
 
